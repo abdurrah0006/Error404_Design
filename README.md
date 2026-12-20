@@ -1,3 +1,5 @@
+> **This project has moved.** [Open the live demo](https://abdurrah0006.github.io/mini-projects/space-404-page/) or [browse the maintained source](https://github.com/abdurrah0006/mini-projects/tree/main/space-404-page). This archive preserves the original history.
+
 # Animated 404 Error Page
 
 A responsive, space-themed 404 page built with **HTML, CSS, and JavaScript**. The page pairs an illustrated astronaut and spacecraft scene with a clear not-found message and navigation back to the main site.
